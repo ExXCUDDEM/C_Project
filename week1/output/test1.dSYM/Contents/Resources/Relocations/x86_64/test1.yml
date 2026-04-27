@@ -1,0 +1,5 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/Users/zhengxiaomin/C/C_Project/week1/output/test1'
+relocations:     []
+...
